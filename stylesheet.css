@@ -1,0 +1,83 @@
+body {
+  margin: 0;
+  font-family: Arial, Helvetica, sans-serif;
+  background: #fff;
+  color: #000;
+}
+
+.page {
+  max-width: 700px;
+  margin: 30px auto;
+  padding: 0 20px;
+}
+
+.title {
+  text-align: center;
+  font-family: Georgia, "Times New Roman", Times, serif;
+  font-size: 28px;
+  font-weight: bold;
+  margin-bottom: 25px;
+}
+
+.form {
+  display: flex;
+  flex-direction: column;
+}
+
+/* Group each field */
+.field {
+  display: flex;
+  flex-direction: column;
+  margin-bottom: 20px;   /* space between fields */
+}
+
+/* Label sits just above the input */
+.field label {
+  margin-bottom: 6px;    /* small gap between label & input */
+  font-size: 16px;
+}
+
+/* Inputs, selects, textareas */
+.field input,
+.field select,
+.field textarea {
+  padding: 10px;
+  font-size: 15px;
+  border: 1px solid #ccc;
+  border-radius: 4px;
+  box-sizing: border-box;
+}
+
+/* Placeholder style */
+.field input::placeholder,
+.field textarea::placeholder {
+  color: #888;
+}
+
+/* Comment box larger */
+.field textarea {
+  height: 200px;
+  resize: none;
+}
+
+/* Extra space before submit */
+.field:last-of-type {
+  margin-bottom: 30px;
+}
+
+/* Submit button */
+.form button {
+  width: 100%;
+  padding: 12px;
+  font-size: 16px;
+  font-weight: bold;
+  background: #000;
+  color: #fff;
+  border: none;
+  border-radius: 6px;
+  cursor: pointer;
+}
+
+.form button:hover {
+  opacity: 0.9;
+}
